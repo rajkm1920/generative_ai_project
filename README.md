@@ -2,7 +2,7 @@
 
 A structured template for building robust generative AI applications, with modular organization and best practices built-in.
 
-![genai_project](https://github.com/honestsoul/generative_ai_project/blob/96dae125f58ede47f1bc3034790498f103903772/examples/genai_project.jpg)
+![genai_project](https://github.com/rajkm1920/generative_ai_project/blob/main/examples/genai_project.jpg)
 
 
 
@@ -141,13 +141,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-- **Brij Kishore Pandey**
+- **Raj Kumar Maurya**
 
 ## 📧 Contact
 
 For any queries, reach out to:
-- GitHub: [@honestsoul](https://github.com/honestsoul)
-- Email: brij.pydata@gmail.com
+- GitHub: [@rajkm1920](https://github.com/rajkm1920/)
+- Email: rajkm1920@rediffmail.com
 
 ---
 ⭐ If you find this template useful, please consider giving it a star!
